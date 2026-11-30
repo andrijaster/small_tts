@@ -1,21 +1,21 @@
 # Listening samples
 
-Speech from the models of this repository. Nothing here was recorded: apart from the two reference samples in the cloning section, every clip is synthesised. **The same list as a page with players: <https://andrijaster.github.io/small_tts/samples/>.** A link below plays the clip in the browser.
+Speech from the models of this repository. The first section is from an earlier model that is not released. Nothing here was recorded: apart from the two reference samples in the cloning section, every clip is synthesised. **The same list as a page with players: <https://andrijaster.github.io/small_tts/samples/>.** A link below plays the clip in the browser.
 
 ## One voice in all eight languages
 
-The released model of 4.6 million parameters. Two of its voices that were recorded in one language only, the English voice of LJSpeech and the German voice of Thorsten-Voice, read all eight languages. No speaker in the training data was recorded in two languages.
+A female and a male voice, each reading all eight languages. These clips come from an earlier model of the same architecture (4.6 million parameters, one file for all eight languages and both voices), trained on synthetic speech of the two voices in every language; that model is not part of the release.
 
-| Language | Text | LJSpeech voice (recorded in English) | Thorsten voice (recorded in German) |
+| Language | Text | Female voice | Male voice |
 |---|---|---|---|
-| Serbian | Da li je ispit sutra? | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/ljspeech_f1/sr_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/thorsten_m1/sr_001.wav) |
-| English | Don't forget that Tom can't do that very well. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/ljspeech_f1/en_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/thorsten_m1/en_001.wav) |
-| French | N'être pas écouté, ce n'est pas une raison pour se taire. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/ljspeech_f1/fr_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/thorsten_m1/fr_001.wav) |
-| Mandarin | 你大得足够养活自己了。 | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/ljspeech_f1/zh_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/thorsten_m1/zh_001.wav) |
-| German | Wir glauben, dass sein Nachname Jackson ist. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/ljspeech_f1/de_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/thorsten_m1/de_001.wav) |
-| Spanish | No te quiero para nada. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/ljspeech_f1/es_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/thorsten_m1/es_001.wav) |
-| Russian | Новый спортивный комплекс большой и хороший. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/ljspeech_f1/ru_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/thorsten_m1/ru_001.wav) |
-| Arabic | كان ياني يحب ذلك المسجد. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/ljspeech_f1/ar_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/thorsten_m1/ar_001.wav) |
+| Serbian | Da li je ispit sutra? | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/female/sr_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/male/sr_001.wav) |
+| English | Don't forget that Tom can't do that very well. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/female/en_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/male/en_001.wav) |
+| French | N'être pas écouté, ce n'est pas une raison pour se taire. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/female/fr_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/male/fr_001.wav) |
+| Mandarin | 你大得足够养活自己了。 | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/female/zh_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/male/zh_001.wav) |
+| German | Wir glauben, dass sein Nachname Jackson ist. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/female/de_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/male/de_001.wav) |
+| Spanish | No te quiero para nada. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/female/es_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/male/es_001.wav) |
+| Russian | Новый спортивный комплекс большой и хороший. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/female/ru_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/male/ru_001.wav) |
+| Arabic | كان ياني يحب ذلك المسجد. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/female/ar_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/male/ar_001.wav) |
 
 ## A cloned voice in all eight languages
 
@@ -55,7 +55,7 @@ All clips are the output of the released models as it is, at 24 kHz, with nothin
 
 ## Eight languages, native voices
 
-The same model; every language is read by a voice recorded in that language. The sentences are test sentences the model never saw.
+The released model of 4.6 million parameters; every language is read by a voice recorded in that language. The sentences are test sentences the model never saw.
 
 | Language | Voice from | Text | Audio |
 |---|---|---|---|
