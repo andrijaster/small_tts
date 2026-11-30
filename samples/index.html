@@ -14,26 +14,7 @@ audio { height: 2rem; width: 13rem; max-width: 100%; vertical-align: middle; }
 code { font-size: .88em; }
 </style></head><body>
 <h1>Listening samples</h1>
-<p class="lead">Speech from the models of <a href="https://github.com/andrijaster/small_tts">github.com/andrijaster/small_tts</a>. Nothing here was recorded: apart from the two reference samples in the last section, every clip is synthesised.</p>
-<h2>Eight languages, native voices</h2><p>The released model of 4.6 million parameters; every language is read by a voice recorded in that language. The sentences are test sentences the model never saw.</p>
-<table><thead><tr><th>Language</th><th>Voice from</th><th>Text</th><th>Audio</th></tr></thead><tbody>
-<tr><td>Serbian</td><td>single-speaker Serbian set</td><td>Da li je ispit sutra?</td><td><audio controls preload="none" src="native/sr_001.wav"></audio></td></tr>
-<tr><td>Serbian</td><td>single-speaker Serbian set</td><td>Šta ne možeš da mi kažeš?</td><td><audio controls preload="none" src="native/sr_002.wav"></audio></td></tr>
-<tr><td>English</td><td>LJSpeech</td><td>Don&#x27;t forget that Tom can&#x27;t do that very well.</td><td><audio controls preload="none" src="native/en_001.wav"></audio></td></tr>
-<tr><td>English</td><td>LJSpeech</td><td>You should know that I&#x27;m in love with Mary.</td><td><audio controls preload="none" src="native/en_002.wav"></audio></td></tr>
-<tr><td>French</td><td>SIWIS</td><td>N&#x27;être pas écouté, ce n&#x27;est pas une raison pour se taire.</td><td><audio controls preload="none" src="native/fr_001.wav"></audio></td></tr>
-<tr><td>French</td><td>SIWIS</td><td>Ce sont eux mes préférés.</td><td><audio controls preload="none" src="native/fr_002.wav"></audio></td></tr>
-<tr><td>Mandarin</td><td>FLEURS-R</td><td>你大得足够养活自己了。</td><td><audio controls preload="none" src="native/zh_001.wav"></audio></td></tr>
-<tr><td>Mandarin</td><td>FLEURS-R</td><td>人生而自由，但无往不在枷锁之中。</td><td><audio controls preload="none" src="native/zh_002.wav"></audio></td></tr>
-<tr><td>German</td><td>Thorsten-Voice</td><td>Wir glauben, dass sein Nachname Jackson ist.</td><td><audio controls preload="none" src="native/de_001.wav"></audio></td></tr>
-<tr><td>German</td><td>Thorsten-Voice</td><td>Er arbeitete als Angestellter in einer Bank.</td><td><audio controls preload="none" src="native/de_002.wav"></audio></td></tr>
-<tr><td>Spanish</td><td>FLEURS-R</td><td>No te quiero para nada.</td><td><audio controls preload="none" src="native/es_001.wav"></audio></td></tr>
-<tr><td>Spanish</td><td>FLEURS-R</td><td>Ella y yo tenemos la misma edad.</td><td><audio controls preload="none" src="native/es_002.wav"></audio></td></tr>
-<tr><td>Russian</td><td>FLEURS-R</td><td>Новый спортивный комплекс большой и хороший.</td><td><audio controls preload="none" src="native/ru_001.wav"></audio></td></tr>
-<tr><td>Russian</td><td>FLEURS-R</td><td>Мы не должны спешить с этим.</td><td><audio controls preload="none" src="native/ru_002.wav"></audio></td></tr>
-<tr><td>Arabic</td><td>ClArTTS</td><td>كان ياني يحب ذلك المسجد.</td><td><audio controls preload="none" src="native/ar_001.wav"></audio></td></tr>
-<tr><td>Arabic</td><td>ClArTTS</td><td>أرى أن هذا المعجم مفيد للمبتدئين.</td><td><audio controls preload="none" src="native/ar_002.wav"></audio></td></tr>
-</tbody></table>
+<p class="lead">Speech from the models of <a href="https://github.com/andrijaster/small_tts">github.com/andrijaster/small_tts</a>. Nothing here was recorded: apart from the two reference samples in the cloning section, every clip is synthesised.</p>
 <h2>One voice in all eight languages</h2><p>Two voices that were recorded in one language only, the English voice of LJSpeech and the German voice of Thorsten-Voice, read all eight languages. No speaker in the training data was recorded in two languages.</p>
 <table><thead><tr><th>Language</th><th>Text</th><th>LJSpeech voice (recorded in English)</th><th>Thorsten voice (recorded in German)</th></tr></thead><tbody>
 <tr><td>Serbian</td><td>Da li je ispit sutra?</td><td><audio controls preload="none" src="one_voice/ljspeech_f1/sr_001.wav"></audio></td><td><audio controls preload="none" src="one_voice/thorsten_m1/sr_001.wav"></audio></td></tr>
@@ -69,4 +50,23 @@ code { font-size: .88em; }
 <tr><td>Arabic</td><td>من كم يوم تتالف السنة الكبيسة ؟</td><td><audio controls preload="none" src="clone/plain/174_ar_1.wav"></audio></td><td><audio controls preload="none" src="clone/pulled/174_ar_1.wav"></audio></td></tr>
 </tbody></table>
 <p class="note">All clips are the output of the released models as it is, at 24 kHz, with nothing chosen by ear: the sentences are fixed by their number in the test sets (<code>eval/texts.jsonl</code>, <code>eval/clone_set.jsonl</code>). The two reference samples are recordings from LibriTTS-R (CC BY 4.0), which is derived from public-domain LibriVox audiobooks.</p>
+<h2>Eight languages, native voices</h2><p>The released model of 4.6 million parameters; every language is read by a voice recorded in that language. The sentences are test sentences the model never saw.</p>
+<table><thead><tr><th>Language</th><th>Voice from</th><th>Text</th><th>Audio</th></tr></thead><tbody>
+<tr><td>Serbian</td><td>single-speaker Serbian set</td><td>Da li je ispit sutra?</td><td><audio controls preload="none" src="native/sr_001.wav"></audio></td></tr>
+<tr><td>Serbian</td><td>single-speaker Serbian set</td><td>Šta ne možeš da mi kažeš?</td><td><audio controls preload="none" src="native/sr_002.wav"></audio></td></tr>
+<tr><td>English</td><td>LJSpeech</td><td>Don&#x27;t forget that Tom can&#x27;t do that very well.</td><td><audio controls preload="none" src="native/en_001.wav"></audio></td></tr>
+<tr><td>English</td><td>LJSpeech</td><td>You should know that I&#x27;m in love with Mary.</td><td><audio controls preload="none" src="native/en_002.wav"></audio></td></tr>
+<tr><td>French</td><td>SIWIS</td><td>N&#x27;être pas écouté, ce n&#x27;est pas une raison pour se taire.</td><td><audio controls preload="none" src="native/fr_001.wav"></audio></td></tr>
+<tr><td>French</td><td>SIWIS</td><td>Ce sont eux mes préférés.</td><td><audio controls preload="none" src="native/fr_002.wav"></audio></td></tr>
+<tr><td>Mandarin</td><td>FLEURS-R</td><td>你大得足够养活自己了。</td><td><audio controls preload="none" src="native/zh_001.wav"></audio></td></tr>
+<tr><td>Mandarin</td><td>FLEURS-R</td><td>人生而自由，但无往不在枷锁之中。</td><td><audio controls preload="none" src="native/zh_002.wav"></audio></td></tr>
+<tr><td>German</td><td>Thorsten-Voice</td><td>Wir glauben, dass sein Nachname Jackson ist.</td><td><audio controls preload="none" src="native/de_001.wav"></audio></td></tr>
+<tr><td>German</td><td>Thorsten-Voice</td><td>Er arbeitete als Angestellter in einer Bank.</td><td><audio controls preload="none" src="native/de_002.wav"></audio></td></tr>
+<tr><td>Spanish</td><td>FLEURS-R</td><td>No te quiero para nada.</td><td><audio controls preload="none" src="native/es_001.wav"></audio></td></tr>
+<tr><td>Spanish</td><td>FLEURS-R</td><td>Ella y yo tenemos la misma edad.</td><td><audio controls preload="none" src="native/es_002.wav"></audio></td></tr>
+<tr><td>Russian</td><td>FLEURS-R</td><td>Новый спортивный комплекс большой и хороший.</td><td><audio controls preload="none" src="native/ru_001.wav"></audio></td></tr>
+<tr><td>Russian</td><td>FLEURS-R</td><td>Мы не должны спешить с этим.</td><td><audio controls preload="none" src="native/ru_002.wav"></audio></td></tr>
+<tr><td>Arabic</td><td>ClArTTS</td><td>كان ياني يحب ذلك المسجد.</td><td><audio controls preload="none" src="native/ar_001.wav"></audio></td></tr>
+<tr><td>Arabic</td><td>ClArTTS</td><td>أرى أن هذا المعجم مفيد للمبتدئين.</td><td><audio controls preload="none" src="native/ar_002.wav"></audio></td></tr>
+</tbody></table>
 </body></html>
