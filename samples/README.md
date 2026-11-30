@@ -4,7 +4,7 @@ Speech from the models of this repository. Nothing here was recorded: apart from
 
 ## One voice in all eight languages
 
-Two voices that were recorded in one language only, the English voice of LJSpeech and the German voice of Thorsten-Voice, read all eight languages. No speaker in the training data was recorded in two languages.
+The released model of 4.6 million parameters. Two of its voices that were recorded in one language only, the English voice of LJSpeech and the German voice of Thorsten-Voice, read all eight languages. No speaker in the training data was recorded in two languages.
 
 | Language | Text | LJSpeech voice (recorded in English) | Thorsten voice (recorded in German) |
 |---|---|---|---|
@@ -55,7 +55,7 @@ All clips are the output of the released models as it is, at 24 kHz, with nothin
 
 ## Eight languages, native voices
 
-The released model of 4.6 million parameters; every language is read by a voice recorded in that language. The sentences are test sentences the model never saw.
+The same model; every language is read by a voice recorded in that language. The sentences are test sentences the model never saw.
 
 | Language | Voice from | Text | Audio |
 |---|---|---|---|
