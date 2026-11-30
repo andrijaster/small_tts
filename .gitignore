@@ -1,0 +1,30 @@
+# internal material: notes, older experiments, models and data that are not published
+/interno/
+/rad/
+# generated
+__pycache__/
+*.pyc
+*.egg-info/
+/build/
+/dist/
+.venv/
+# audio, weights and other large outputs never go into the repository
+*.wav
+*.flac
+*.mp3
+*.pt
+*.onnx
+*.safetensors
+# except the listening samples
+!/samples/**/*.wav
+# LaTeX
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/*.toc
+paper/main.pdf

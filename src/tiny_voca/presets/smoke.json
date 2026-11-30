@@ -1,0 +1,8 @@
+{
+ "about": "A few steps on a handful of clips, to check that the installation and the data work. The result does not speak.",
+ "steps": 30,
+ "model": {"chunk_words": 3, "pitch_filter": 7, "cep_causal": 200},
+ "train": {"batch-frames": 2000, "max-batch": 8, "gan-ratio": 0.7, "gan-start": 10, "gan-ramp": 10, "teacher-hold": 10, "teacher-ramp": 10, "teacher-final": 0,
+           "validation-size": 4, "warmup": 10, "save-every": 10, "log-every": 5, "silent-pauses": true, "trim-edges": [6, 10], "pitch-outliers": 0.55,
+           "weights": {"pitch_spread": 0, "pitch_swing": 2, "envelope_spread": 5, "pulse_shape": 10}}
+}

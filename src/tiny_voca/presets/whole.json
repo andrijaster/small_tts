@@ -1,0 +1,8 @@
+{
+ "about": "As 'paper', without streaming: every phoneme sees the whole sentence.",
+ "steps": 60000,
+ "model": {"chunk_words": 0, "pitch_filter": 7, "cep_causal": 200},
+ "train": {"batch-frames": 9000, "max-batch": 32, "gan-ratio": 0.7, "gan-start": 8000, "teacher-final": 0, "validation-size": 96,
+           "lr-half-life": 300000, "silent-pauses": true, "trim-edges": [6, 10], "pitch-outliers": 0.55,
+           "weights": {"pitch_spread": 0, "pitch_swing": 2, "envelope_spread": 5, "pulse_shape": 10}}
+}

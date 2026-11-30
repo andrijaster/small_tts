@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiny-voca"
+version = "0.2.0"
+description = "A 4.6M-parameter multilingual, streaming text-to-speech model with table voices and voice cloning (built on tiny-voca)"
+readme = "README.md"
+authors = [{ name = "Muhammed Nazeem" }]
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4,<3", "numpy>=1.24,<3", "soundfile>=0.12,<1"]
+
+[project.optional-dependencies]
+# The "own" front end: text to phonemes without eSpeak.
+own = ["dizione @ git+https://github.com/n4ze3m/dizione"]
+prepare = ["librosa>=0.10.2,<1", "pyarrow>=15", "huggingface-hub>=0.34,<2"]
+# Annotation only: the pretrained phoneme recogniser used for forced alignment.
+annotate = ["transformers>=4.40,<5", "torchaudio>=2.1,<3", "scipy>=1.10,<2", "huggingface-hub>=0.34,<2"]
+# Text front ends of the languages other than English and Serbian (French, German, Spanish, Russian, Arabic through
+# gruut and its language packs, Mandarin through pypinyin, Russian stress, Arabic diacritics). German also needs the
+# file german_mfa.dict in a folder named by TINY_VOCA_DEPS (see README). Versions we ran: requirements/languages.txt.
+languages = ["gruut>=2.4,<3", "gruut-lang-fr", "gruut-lang-de", "gruut-lang-es", "gruut-lang-ru", "gruut-lang-ar",
+             "pypinyin", "zhconv", "silero-stress", "catt-tashkeel", "onnxruntime", "num2words"]
+# Evaluation only: ASR scoring and comparison with recordings.
+evaluate = ["faster-whisper>=1.0,<2", "jiwer>=3,<5", "librosa>=0.10.2,<1", "scipy>=1.10,<2"]
+
+[project.scripts]
+voca = "tiny_voca.cli:main"
+tiny-voca-prepare = "tiny_voca.prepare:main"
+tiny-voca-annotate = "tiny_voca.annotate:main"
+tiny-voca-train = "tiny_voca.train:main"
+tiny-voca-evaluate = "tiny_voca.evaluate:main"
+tiny-voca-speak = "tiny_voca.infer:main"
+tiny-voca-inspect = "tiny_voca.inspect:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tiny_voca = ["langid.json", "presets/*.json"]

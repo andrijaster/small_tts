@@ -1,0 +1,4 @@
+This repository is built on tiny-voca by Muhammed Nazeem (https://github.com/n4ze3m/tiny-voca), Apache License 2.0.
+The package under src/tiny_voca started from that code and has been changed: eight languages, a voice table shared
+across languages, voice cloning from a speaker embedding, word-chunk streaming, forced alignment for the new languages,
+a finer vocoder envelope and statistic-matching training losses. See README.md for the list of changes.

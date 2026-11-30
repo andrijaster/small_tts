@@ -1,0 +1,13 @@
+# The versions of the language front-end packages the released model was trained and tested with.
+gruut==2.4.0
+gruut-ipa==0.13.0
+gruut-lang-fr==2.0.2
+gruut-lang-de==2.0.1
+gruut-lang-es==2.0.1
+gruut-lang-ru==2.0.1
+gruut-lang-ar==2.0.1
+pypinyin==0.55.0
+zhconv==1.4.3
+silero-stress==1.5
+catt-tashkeel==1.0.2
+onnxruntime==1.32.0

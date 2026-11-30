@@ -1,0 +1,8 @@
+{
+ "about": "The recipe of the released model: streaming by chunks of three words, a harmonic envelope of 200 cepstral coefficients, statistic-matching losses. About three and a half hours on one modern graphics card for 120 hours of speech.",
+ "steps": 60000,
+ "model": {"chunk_words": 3, "pitch_filter": 7, "cep_causal": 200},
+ "train": {"batch-frames": 9000, "max-batch": 32, "gan-ratio": 0.7, "gan-start": 8000, "teacher-final": 0, "validation-size": 96,
+           "lr-half-life": 300000, "silent-pauses": true, "trim-edges": [6, 10], "pitch-outliers": 0.55,
+           "weights": {"pitch_spread": 0, "pitch_swing": 2, "envelope_spread": 5, "pulse_shape": 10}}
+}
