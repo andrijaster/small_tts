@@ -17,7 +17,6 @@ code { font-size: .88em; }
 <p class="lead">Speech from the models of <a href="https://github.com/andrijaster/small_tts">github.com/andrijaster/small_tts</a>. The first section is from an earlier model that is not released. Nothing here was recorded: apart from the two reference samples in the cloning section, every clip is synthesised.</p>
 <h2>One voice in all eight languages</h2><p>A female and a male voice, each reading all eight languages. These clips come from an earlier model of the same architecture (4.6 million parameters, one file for all eight languages and both voices), trained on synthetic speech of the two voices in every language; that model is not part of the release.</p>
 <table><thead><tr><th>Language</th><th>Text</th><th>Female voice</th><th>Male voice</th></tr></thead><tbody>
-<tr><td>Serbian</td><td>Da li je ispit sutra?</td><td><audio controls preload="none" src="one_voice/female/sr_001.wav"></audio></td><td><audio controls preload="none" src="one_voice/male/sr_001.wav"></audio></td></tr>
 <tr><td>English</td><td>Don&#x27;t forget that Tom can&#x27;t do that very well.</td><td><audio controls preload="none" src="one_voice/female/en_001.wav"></audio></td><td><audio controls preload="none" src="one_voice/male/en_001.wav"></audio></td></tr>
 <tr><td>French</td><td>N&#x27;être pas écouté, ce n&#x27;est pas une raison pour se taire.</td><td><audio controls preload="none" src="one_voice/female/fr_001.wav"></audio></td><td><audio controls preload="none" src="one_voice/male/fr_001.wav"></audio></td></tr>
 <tr><td>Mandarin</td><td>你大得足够养活自己了。</td><td><audio controls preload="none" src="one_voice/female/zh_001.wav"></audio></td><td><audio controls preload="none" src="one_voice/male/zh_001.wav"></audio></td></tr>
@@ -25,11 +24,11 @@ code { font-size: .88em; }
 <tr><td>Spanish</td><td>No te quiero para nada.</td><td><audio controls preload="none" src="one_voice/female/es_001.wav"></audio></td><td><audio controls preload="none" src="one_voice/male/es_001.wav"></audio></td></tr>
 <tr><td>Russian</td><td>Новый спортивный комплекс большой и хороший.</td><td><audio controls preload="none" src="one_voice/female/ru_001.wav"></audio></td><td><audio controls preload="none" src="one_voice/male/ru_001.wav"></audio></td></tr>
 <tr><td>Arabic</td><td>كان ياني يحب ذلك المسجد.</td><td><audio controls preload="none" src="one_voice/female/ar_001.wav"></audio></td><td><audio controls preload="none" src="one_voice/male/ar_001.wav"></audio></td></tr>
+<tr><td>Serbian</td><td>Da li je ispit sutra?</td><td><audio controls preload="none" src="one_voice/female/sr_001.wav"></audio></td><td><audio controls preload="none" src="one_voice/male/sr_001.wav"></audio></td></tr>
 </tbody></table>
 <h2>A cloned voice in all eight languages</h2><p>The cloning model of 5.0 million parameters speaks in the voice of a reader it never heard, from one sample of 7 to 13 seconds in English. Two readers of the cloning test set (LibriTTS-R, development set), the first woman and the first man in its order. <em>Plain</em> is the model trained on recordings only; <em>pulled</em> is the same model after the stage that pulls the cloned voice to its reader in the languages the reader never recorded. The plain model has the lower word error, the pulled model keeps the voice more alike across languages.</p>
 <h3>Reader 84 (woman)</h3><p>The sample the voice is taken from: <audio controls preload="none" src="clone/reference/84_a.wav"></audio></p>
 <table><thead><tr><th>Language</th><th>Text</th><th>Plain</th><th>Pulled</th></tr></thead><tbody>
-<tr><td>Serbian</td><td>Da li je ispit sutra?</td><td><audio controls preload="none" src="clone/plain/84_sr_1.wav"></audio></td><td><audio controls preload="none" src="clone/pulled/84_sr_1.wav"></audio></td></tr>
 <tr><td>English</td><td>Don&#x27;t forget that Tom can&#x27;t do that very well.</td><td><audio controls preload="none" src="clone/plain/84_en_1.wav"></audio></td><td><audio controls preload="none" src="clone/pulled/84_en_1.wav"></audio></td></tr>
 <tr><td>French</td><td>N&#x27;être pas écouté, ce n&#x27;est pas une raison pour se taire.</td><td><audio controls preload="none" src="clone/plain/84_fr_1.wav"></audio></td><td><audio controls preload="none" src="clone/pulled/84_fr_1.wav"></audio></td></tr>
 <tr><td>Mandarin</td><td>你大得足够养活自己了。</td><td><audio controls preload="none" src="clone/plain/84_zh_1.wav"></audio></td><td><audio controls preload="none" src="clone/pulled/84_zh_1.wav"></audio></td></tr>
@@ -37,10 +36,10 @@ code { font-size: .88em; }
 <tr><td>Spanish</td><td>No te quiero para nada.</td><td><audio controls preload="none" src="clone/plain/84_es_1.wav"></audio></td><td><audio controls preload="none" src="clone/pulled/84_es_1.wav"></audio></td></tr>
 <tr><td>Russian</td><td>Новый спортивный комплекс большой и хороший.</td><td><audio controls preload="none" src="clone/plain/84_ru_1.wav"></audio></td><td><audio controls preload="none" src="clone/pulled/84_ru_1.wav"></audio></td></tr>
 <tr><td>Arabic</td><td>كان ياني يحب ذلك المسجد.</td><td><audio controls preload="none" src="clone/plain/84_ar_1.wav"></audio></td><td><audio controls preload="none" src="clone/pulled/84_ar_1.wav"></audio></td></tr>
+<tr><td>Serbian</td><td>Da li je ispit sutra?</td><td><audio controls preload="none" src="clone/plain/84_sr_1.wav"></audio></td><td><audio controls preload="none" src="clone/pulled/84_sr_1.wav"></audio></td></tr>
 </tbody></table>
 <h3>Reader 174 (man)</h3><p>The sample the voice is taken from: <audio controls preload="none" src="clone/reference/174_a.wav"></audio></p>
 <table><thead><tr><th>Language</th><th>Text</th><th>Plain</th><th>Pulled</th></tr></thead><tbody>
-<tr><td>Serbian</td><td>Bez latinskog, ne bi postojala medicina.</td><td><audio controls preload="none" src="clone/plain/174_sr_1.wav"></audio></td><td><audio controls preload="none" src="clone/pulled/174_sr_1.wav"></audio></td></tr>
 <tr><td>English</td><td>Tom, I think you should watch this movie.</td><td><audio controls preload="none" src="clone/plain/174_en_1.wav"></audio></td><td><audio controls preload="none" src="clone/pulled/174_en_1.wav"></audio></td></tr>
 <tr><td>French</td><td>Tu veux sortir d&#x27;ici, non ?</td><td><audio controls preload="none" src="clone/plain/174_fr_1.wav"></audio></td><td><audio controls preload="none" src="clone/pulled/174_fr_1.wav"></audio></td></tr>
 <tr><td>Mandarin</td><td>这不是个好惊喜吗？</td><td><audio controls preload="none" src="clone/plain/174_zh_1.wav"></audio></td><td><audio controls preload="none" src="clone/pulled/174_zh_1.wav"></audio></td></tr>
@@ -48,12 +47,11 @@ code { font-size: .88em; }
 <tr><td>Spanish</td><td>Estoy muy agradecido de que me hayan aceptado tan calurosamente.</td><td><audio controls preload="none" src="clone/plain/174_es_1.wav"></audio></td><td><audio controls preload="none" src="clone/pulled/174_es_1.wav"></audio></td></tr>
 <tr><td>Russian</td><td>Их сад - произведение искусства.</td><td><audio controls preload="none" src="clone/plain/174_ru_1.wav"></audio></td><td><audio controls preload="none" src="clone/pulled/174_ru_1.wav"></audio></td></tr>
 <tr><td>Arabic</td><td>من كم يوم تتالف السنة الكبيسة ؟</td><td><audio controls preload="none" src="clone/plain/174_ar_1.wav"></audio></td><td><audio controls preload="none" src="clone/pulled/174_ar_1.wav"></audio></td></tr>
+<tr><td>Serbian</td><td>Bez latinskog, ne bi postojala medicina.</td><td><audio controls preload="none" src="clone/plain/174_sr_1.wav"></audio></td><td><audio controls preload="none" src="clone/pulled/174_sr_1.wav"></audio></td></tr>
 </tbody></table>
-<p class="note">All clips are the output of the released models as it is, at 24 kHz, with nothing chosen by ear: the sentences are fixed by their number in the test sets (<code>eval/texts.jsonl</code>, <code>eval/clone_set.jsonl</code>). The two reference samples are recordings from LibriTTS-R (CC BY 4.0), which is derived from public-domain LibriVox audiobooks.</p>
+<p class="note">All clips are the output of the models as it is, at 24 kHz, and the sentences were not chosen by ear: they are fixed by their number in the test sets (<code>eval/texts.jsonl</code>, <code>eval/clone_set.jsonl</code>). The two reference samples are recordings from LibriTTS-R (CC BY 4.0), which is derived from public-domain LibriVox audiobooks.</p>
 <h2>Eight languages, native voices</h2><p>The released model of 4.6 million parameters; every language is read by a voice recorded in that language. The sentences are test sentences the model never saw.</p>
 <table><thead><tr><th>Language</th><th>Voice from</th><th>Text</th><th>Audio</th></tr></thead><tbody>
-<tr><td>Serbian</td><td>single-speaker Serbian set</td><td>Da li je ispit sutra?</td><td><audio controls preload="none" src="native/sr_001.wav"></audio></td></tr>
-<tr><td>Serbian</td><td>single-speaker Serbian set</td><td>Šta ne možeš da mi kažeš?</td><td><audio controls preload="none" src="native/sr_002.wav"></audio></td></tr>
 <tr><td>English</td><td>LJSpeech</td><td>Don&#x27;t forget that Tom can&#x27;t do that very well.</td><td><audio controls preload="none" src="native/en_001.wav"></audio></td></tr>
 <tr><td>English</td><td>LJSpeech</td><td>You should know that I&#x27;m in love with Mary.</td><td><audio controls preload="none" src="native/en_002.wav"></audio></td></tr>
 <tr><td>French</td><td>SIWIS</td><td>N&#x27;être pas écouté, ce n&#x27;est pas une raison pour se taire.</td><td><audio controls preload="none" src="native/fr_001.wav"></audio></td></tr>
@@ -68,5 +66,7 @@ code { font-size: .88em; }
 <tr><td>Russian</td><td>FLEURS-R</td><td>Мы не должны спешить с этим.</td><td><audio controls preload="none" src="native/ru_002.wav"></audio></td></tr>
 <tr><td>Arabic</td><td>ClArTTS</td><td>كان ياني يحب ذلك المسجد.</td><td><audio controls preload="none" src="native/ar_001.wav"></audio></td></tr>
 <tr><td>Arabic</td><td>ClArTTS</td><td>أرى أن هذا المعجم مفيد للمبتدئين.</td><td><audio controls preload="none" src="native/ar_002.wav"></audio></td></tr>
+<tr><td>Serbian</td><td>single-speaker Serbian set</td><td>Da li je ispit sutra?</td><td><audio controls preload="none" src="native/sr_001.wav"></audio></td></tr>
+<tr><td>Serbian</td><td>single-speaker Serbian set</td><td>Šta ne možeš da mi kažeš?</td><td><audio controls preload="none" src="native/sr_002.wav"></audio></td></tr>
 </tbody></table>
 </body></html>

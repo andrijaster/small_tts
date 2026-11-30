@@ -2,7 +2,7 @@
 
 A text-to-speech model with about 4.6 million parameters that
 
-- speaks eight languages (Serbian, English, French, Mandarin, German, Spanish, Russian, Arabic),
+- speaks eight languages (English, French, Mandarin, German, Spanish, Russian, Arabic, Serbian),
 - has a table of voices shared by all languages: any voice can read any language,
 - clones a voice from a few seconds of speech (a second model, about 5.0 million parameters, released in two forms:
   plain, with the lowest word error, and pulled, in which the cloned voice is equally similar to its speaker in all

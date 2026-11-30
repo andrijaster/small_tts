@@ -8,7 +8,6 @@ A female and a male voice, each reading all eight languages. These clips come fr
 
 | Language | Text | Female voice | Male voice |
 |---|---|---|---|
-| Serbian | Da li je ispit sutra? | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/female/sr_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/male/sr_001.wav) |
 | English | Don't forget that Tom can't do that very well. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/female/en_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/male/en_001.wav) |
 | French | N'être pas écouté, ce n'est pas une raison pour se taire. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/female/fr_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/male/fr_001.wav) |
 | Mandarin | 你大得足够养活自己了。 | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/female/zh_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/male/zh_001.wav) |
@@ -16,6 +15,7 @@ A female and a male voice, each reading all eight languages. These clips come fr
 | Spanish | No te quiero para nada. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/female/es_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/male/es_001.wav) |
 | Russian | Новый спортивный комплекс большой и хороший. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/female/ru_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/male/ru_001.wav) |
 | Arabic | كان ياني يحب ذلك المسجد. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/female/ar_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/male/ar_001.wav) |
+| Serbian | Da li je ispit sutra? | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/female/sr_001.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/one_voice/male/sr_001.wav) |
 
 ## A cloned voice in all eight languages
 
@@ -27,7 +27,6 @@ The sample the voice is taken from: [listen](https://raw.githubusercontent.com/a
 
 | Language | Text | Plain | Pulled |
 |---|---|---|---|
-| Serbian | Da li je ispit sutra? | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/plain/84_sr_1.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/pulled/84_sr_1.wav) |
 | English | Don't forget that Tom can't do that very well. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/plain/84_en_1.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/pulled/84_en_1.wav) |
 | French | N'être pas écouté, ce n'est pas une raison pour se taire. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/plain/84_fr_1.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/pulled/84_fr_1.wav) |
 | Mandarin | 你大得足够养活自己了。 | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/plain/84_zh_1.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/pulled/84_zh_1.wav) |
@@ -35,6 +34,7 @@ The sample the voice is taken from: [listen](https://raw.githubusercontent.com/a
 | Spanish | No te quiero para nada. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/plain/84_es_1.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/pulled/84_es_1.wav) |
 | Russian | Новый спортивный комплекс большой и хороший. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/plain/84_ru_1.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/pulled/84_ru_1.wav) |
 | Arabic | كان ياني يحب ذلك المسجد. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/plain/84_ar_1.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/pulled/84_ar_1.wav) |
+| Serbian | Da li je ispit sutra? | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/plain/84_sr_1.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/pulled/84_sr_1.wav) |
 
 ### Reader 174 (man)
 
@@ -42,7 +42,6 @@ The sample the voice is taken from: [listen](https://raw.githubusercontent.com/a
 
 | Language | Text | Plain | Pulled |
 |---|---|---|---|
-| Serbian | Bez latinskog, ne bi postojala medicina. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/plain/174_sr_1.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/pulled/174_sr_1.wav) |
 | English | Tom, I think you should watch this movie. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/plain/174_en_1.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/pulled/174_en_1.wav) |
 | French | Tu veux sortir d'ici, non ? | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/plain/174_fr_1.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/pulled/174_fr_1.wav) |
 | Mandarin | 这不是个好惊喜吗？ | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/plain/174_zh_1.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/pulled/174_zh_1.wav) |
@@ -50,8 +49,9 @@ The sample the voice is taken from: [listen](https://raw.githubusercontent.com/a
 | Spanish | Estoy muy agradecido de que me hayan aceptado tan calurosamente. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/plain/174_es_1.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/pulled/174_es_1.wav) |
 | Russian | Их сад - произведение искусства. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/plain/174_ru_1.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/pulled/174_ru_1.wav) |
 | Arabic | من كم يوم تتالف السنة الكبيسة ؟ | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/plain/174_ar_1.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/pulled/174_ar_1.wav) |
+| Serbian | Bez latinskog, ne bi postojala medicina. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/plain/174_sr_1.wav) | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/clone/pulled/174_sr_1.wav) |
 
-All clips are the output of the released models as it is, at 24 kHz, with nothing chosen by ear: the sentences are fixed by their number in the test sets (`eval/texts.jsonl`, `eval/clone_set.jsonl`). The two reference samples are recordings from LibriTTS-R (CC BY 4.0), which is derived from public-domain LibriVox audiobooks.
+All clips are the output of the models as it is, at 24 kHz, and the sentences were not chosen by ear: they are fixed by their number in the test sets (`eval/texts.jsonl`, `eval/clone_set.jsonl`). The two reference samples are recordings from LibriTTS-R (CC BY 4.0), which is derived from public-domain LibriVox audiobooks.
 
 ## Eight languages, native voices
 
@@ -59,8 +59,6 @@ The released model of 4.6 million parameters; every language is read by a voice 
 
 | Language | Voice from | Text | Audio |
 |---|---|---|---|
-| Serbian | single-speaker Serbian set | Da li je ispit sutra? | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/native/sr_001.wav) |
-| Serbian | single-speaker Serbian set | Šta ne možeš da mi kažeš? | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/native/sr_002.wav) |
 | English | LJSpeech | Don't forget that Tom can't do that very well. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/native/en_001.wav) |
 | English | LJSpeech | You should know that I'm in love with Mary. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/native/en_002.wav) |
 | French | SIWIS | N'être pas écouté, ce n'est pas une raison pour se taire. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/native/fr_001.wav) |
@@ -75,3 +73,5 @@ The released model of 4.6 million parameters; every language is read by a voice 
 | Russian | FLEURS-R | Мы не должны спешить с этим. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/native/ru_002.wav) |
 | Arabic | ClArTTS | كان ياني يحب ذلك المسجد. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/native/ar_001.wav) |
 | Arabic | ClArTTS | أرى أن هذا المعجم مفيد للمبتدئين. | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/native/ar_002.wav) |
+| Serbian | single-speaker Serbian set | Da li je ispit sutra? | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/native/sr_001.wav) |
+| Serbian | single-speaker Serbian set | Šta ne možeš da mi kažeš? | [listen](https://raw.githubusercontent.com/andrijaster/small_tts/main/samples/native/sr_002.wav) |
