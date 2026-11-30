@@ -11,8 +11,9 @@ A text-to-speech model with about 4.6 million parameters that
 - streams: text may arrive word by word, and the audio of a chunk of words equals the audio of the whole utterance,
 - runs many times faster than real time on one processor core.
 
-**Listen:** [`samples/`](samples/README.md) has the released model in all eight languages, one voice reading all eight,
-and a cloned voice in all eight from one English sample (`samples/index.html` is the same as a page with players).
+**Listen: <https://andrijaster.github.io/small_tts/samples/>** is a page with players: the released model in all
+eight languages, one voice reading all eight, and a cloned voice in all eight from one English sample. The same clips
+are in [`samples/`](samples/README.md).
 
 The published model is trained from scratch on freely licensed recordings only (123 hours, 88 voices).
 The code is built on [tiny-voca](https://github.com/n4ze3m/tiny-voca) (Apache-2.0); see `NOTICE`.

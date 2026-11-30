@@ -1,6 +1,6 @@
 # Listening samples
 
-Speech from the models of this repository. Nothing here was recorded: apart from the two reference samples in the last section, every clip is synthesised. A link plays the clip in the browser; `index.html` in this folder is the same list as a page with players.
+Speech from the models of this repository. Nothing here was recorded: apart from the two reference samples in the last section, every clip is synthesised. **The same list as a page with players: <https://andrijaster.github.io/small_tts/samples/>.** A link below plays the clip in the browser.
 
 ## Eight languages, native voices
 
