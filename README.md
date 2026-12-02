@@ -32,6 +32,33 @@ voca check                                      # what is installed, which langu
 (Montreal Forced Aligner, CC BY 4.0): put it in any folder and set `TINY_VOCA_DEPS` to that folder.
 Serbian pitch accents are read from a dictionary named by `TINY_VOCA_SR_ACCENTS`; without it Serbian is read without accents.
 
+## The released models
+
+Three files are attached to the [release](https://github.com/andrijaster/small_tts/releases/tag/v1.0):
+
+| File | What it is |
+|---|---|
+| `small_tts_voices.pt` (18.5 MB) | The model of the paper: 4.6 million parameters, eight languages, 88 voices, every voice in every language. |
+| `small_tts_clone_plain.pt` (20 MB) | The cloning model, 5.0 million parameters: a voice from a few seconds of speech; the lowest word error. |
+| `small_tts_clone_pulled.pt` (20 MB) | The same with the cloned voice pulled to its speaker in every language: equally similar in all eight. |
+
+```bash
+curl -LO https://github.com/andrijaster/small_tts/releases/download/v1.0/small_tts_voices.pt
+voca speak --run small_tts_voices.pt --voice thorsten_m1 --lang en --text "This voice was recorded in German." --out a.wav
+voca speak --run small_tts_voices.pt --voice ljspeech_f1 --lang fr --text "Je ne sais pas encore." --stream --out b.wav
+
+curl -LO https://github.com/andrijaster/small_tts/releases/download/v1.0/small_tts_clone_pulled.pt
+voca speak --run small_tts_clone_pulled.pt --clone speaker.wav --lang de --text "Guten Tag." --out c.wav
+```
+
+The voices are `ljspeech_f1`, `thorsten_m1`, `siwis_f1`, `clartts_m1`, `sr_single_f1` and the FLEURS-R readers
+`fleurs_<language>_<f|m><number>` (for example `fleurs_es_f01`). `--clone` takes one or more recordings of one speaker,
+a few seconds each; the speaker embedding comes from `microsoft/wavlm-base-plus-sv`, fetched on first use.
+Serbian was trained with pitch accents from the dictionary named above, which is not part of the release.
+
+The weights are free for research and other non-commercial use; commercial use needs the agreement of Factory Group,
+and a person's voice may be cloned only with that person's consent. The full terms are in `MODEL_LICENSE.md`.
+
 ## Train your own model in four commands
 
 You need recordings of one or more voices and their texts. One graphics card is enough; the data steps run on
@@ -146,7 +173,8 @@ sed "s#\"data/libri_refs/#\"$VOCA_WORK/data/libri_refs/#g" $VOCA_REPO/eval/clone
 
 ## Licences
 
-Code: Apache-2.0. Training data of the published model: LibriTTS-R, FLEURS-R, SIWIS, ClArTTS (CC BY 4.0), LJSpeech (public
+Code: Apache-2.0. Model weights: `MODEL_LICENSE.md` (non-commercial; commercial use by agreement with Factory Group).
+Training data of the published model: LibriTTS-R, FLEURS-R, SIWIS, ClArTTS (CC BY 4.0), LJSpeech (public
 domain), Thorsten-Voice (CC0), a single-speaker Serbian set (CC BY 4.0 as stated by its author). The cloning model takes
 a speaker embedding from `microsoft/wavlm-base-plus-sv`; those weights are not part of this repository and carry their
 own licence (CC BY-SA 3.0).
