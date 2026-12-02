@@ -47,6 +47,7 @@ and has a regression test for it.
 """
 
 from dataclasses import dataclass
+import gzip
 import hashlib
 from pathlib import Path
 import json
@@ -442,6 +443,7 @@ def serbian_word(word):
 # Serbian pitch accent, read from a dictionary when TINY_VOCA_SR_ACCENTS names one (form <tab> one digit per
 # syllable: 0 unaccented short, 1 unaccented long, 2 short falling, 3 short rising, 4 long falling, 5 long
 # rising). The level goes to the nucleus of the syllable; a model trained without accents must not get it.
+# The file may be gzipped (.gz). The dictionary of the released models: SR_ACCENT_DICTIONARY.md.
 SERBIAN_ACCENT_VARIABLE = "TINY_VOCA_SR_ACCENTS"
 _SR_ACCENT_LEVEL = {0: 0, 1: 8, 2: 9, 3: 10, 4: 11, 5: 12}
 _SR_NUCLEI = ("a", "e", "i", "o", "u", "r̩")
@@ -456,7 +458,7 @@ def serbian_accents(word, phones):
         return [0] * len(phones)
     if _sr_accents is None or _sr_accents[0] != path:
         table = {}
-        with open(path, encoding="utf-8") as lines:
+        with (gzip.open if str(path).endswith(".gz") else open)(path, "rt", encoding="utf-8") as lines:
             for line in lines:
                 form, _, classes = line.rstrip("\n").partition("\t")
                 table[form] = classes

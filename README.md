@@ -31,6 +31,7 @@ voca check                                      # what is installed, which langu
 `voca check` prints one line per language. German also needs the pronunciation dictionary `german_mfa.dict`
 (Montreal Forced Aligner, CC BY 4.0): put it in any folder and set `TINY_VOCA_DEPS` to that folder.
 Serbian pitch accents are read from a dictionary named by `TINY_VOCA_SR_ACCENTS`; without it Serbian is read without accents.
+The dictionary the released models were trained with, 1.8 million word forms, is in the release: see `SR_ACCENT_DICTIONARY.md`.
 
 ## The released models
 
@@ -54,7 +55,8 @@ voca speak --run small_tts_clone_pulled.pt --clone speaker.wav --lang de --text 
 The voices are `ljspeech_f1`, `thorsten_m1`, `siwis_f1`, `clartts_m1`, `sr_single_f1` and the FLEURS-R readers
 `fleurs_<language>_<f|m><number>` (for example `fleurs_es_f01`). `--clone` takes one or more recordings of one speaker,
 a few seconds each; the speaker embedding comes from `microsoft/wavlm-base-plus-sv`, fetched on first use.
-Serbian was trained with pitch accents from the dictionary named above, which is not part of the release.
+Serbian was trained with pitch accents; for Serbian, download the accent dictionary as well
+(`sr_accent.tsv.gz`, see `SR_ACCENT_DICTIONARY.md`) and set `TINY_VOCA_SR_ACCENTS` to it.
 
 The weights are free for research and other non-commercial use; commercial use needs the agreement of Factory Group,
 and a person's voice may be cloned only with that person's consent. The full terms are in `MODEL_LICENSE.md`.
@@ -174,6 +176,7 @@ sed "s#\"data/libri_refs/#\"$VOCA_WORK/data/libri_refs/#g" $VOCA_REPO/eval/clone
 ## Licences
 
 Code: Apache-2.0. Model weights: `MODEL_LICENSE.md` (non-commercial; commercial use by agreement with Factory Group).
+Serbian accent dictionary: CC BY-SA 4.0 (`SR_ACCENT_DICTIONARY.md`).
 Training data of the published model: LibriTTS-R, FLEURS-R, SIWIS, ClArTTS (CC BY 4.0), LJSpeech (public
 domain), Thorsten-Voice (CC0), a single-speaker Serbian set (CC BY 4.0 as stated by its author). The cloning model takes
 a speaker embedding from `microsoft/wavlm-base-plus-sv`; those weights are not part of this repository and carry their
