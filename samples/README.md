@@ -1,10 +1,10 @@
 # Listening samples
 
-Speech from the models of this repository. The first section is from an earlier model that is not released. Nothing here was recorded: apart from the two reference samples in the cloning section, every clip is synthesised. **The same list as a page with players: <https://andrijaster.github.io/small_tts/samples/>.** A link below plays the clip in the browser.
+Speech from the models of this repository. The first section is from two models of the same architecture that are not released. Nothing here was recorded: apart from the two reference samples in the cloning section, every clip is synthesised. **The same list as a page with players: <https://andrijaster.github.io/small_tts/samples/>.** A link below plays the clip in the browser.
 
 ## One voice in all eight languages
 
-A female and a male voice, each reading all eight languages. These clips come from an earlier model of the same architecture (4.6 million parameters, one file for all eight languages and both voices), trained on synthetic speech of the two voices in every language; that model is not part of the release.
+A female and a male voice, each reading all eight languages. These clips come from two models of the same architecture (4.6 million parameters each, one file per voice for all eight languages), trained on synthetic speech of the voice in every language; they are not part of the release. They were spoken as a language model writes, word by word; in Serbian the accent of every word is chosen from its sentence and made plain in pitch and length.
 
 | Language | Text | Female voice | Male voice |
 |---|---|---|---|
