@@ -16,7 +16,8 @@ eight languages, a cloned voice in all eight from one English sample, and the re
 The same clips are in [`samples/`](samples/README.md).
 
 The published model is trained from scratch on freely licensed recordings only (123 hours, 88 voices).
-The code is built on [tiny-voca](https://github.com/n4ze3m/tiny-voca) (Apache-2.0); see `NOTICE`.
+The code is built on [tiny-voca](https://github.com/n4ze3m/tiny-voca) (Apache-2.0); see `NOTICE`. This repository is
+for non-commercial use; see [Licences](#licences).
 
 ## Install
 
@@ -58,7 +59,8 @@ a few seconds each; the speaker embedding comes from `microsoft/wavlm-base-plus-
 Serbian was trained with pitch accents; for Serbian, download the accent dictionary as well
 (`sr_accent.tsv.gz`, see `SR_ACCENT_DICTIONARY.md`) and set `TINY_VOCA_SR_ACCENTS` to it.
 
-The weights are free for research and other non-commercial use; commercial use needs the agreement of Factory Group,
+The weights are free for research and other non-commercial use; commercial use needs the agreement of Factory Group
+(andrija.petrovic@factoryww.com),
 and a person's voice may be cloned only with that person's consent. The full terms are in `MODEL_LICENSE.md`.
 
 ## Train your own model in four commands
@@ -175,7 +177,10 @@ sed "s#\"data/libri_refs/#\"$VOCA_WORK/data/libri_refs/#g" $VOCA_REPO/eval/clone
 
 ## Licences
 
-Code: Apache-2.0. Model weights: `MODEL_LICENSE.md` (non-commercial; commercial use by agreement with Factory Group).
+Code: PolyForm Noncommercial License 1.0.0 (`LICENSE`); the parts taken from tiny-voca remain under Apache-2.0
+(`LICENSE-tiny-voca`, `NOTICE`). Model weights: `MODEL_LICENSE.md` (non-commercial).
+Any commercial use of the code or of the weights needs the prior written agreement of Factory Group. For a commercial
+licence, contact Andrija Petrović, andrija.petrovic@factoryww.com.
 Serbian accent dictionary: CC BY-SA 4.0 (`SR_ACCENT_DICTIONARY.md`).
 Training data of the published model: LibriTTS-R, FLEURS-R, SIWIS, ClArTTS (CC BY 4.0), LJSpeech (public
 domain), Thorsten-Voice (CC0), a single-speaker Serbian set (CC BY 4.0 as stated by its author). The cloning model takes

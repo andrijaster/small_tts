@@ -1,4 +1,13 @@
+Required Notice: Copyright (c) 2026 Factory Group, Belgrade, Serbia (https://github.com/andrijaster/small_tts)
+
+The code of this repository, with the exception noted below, is licensed under the PolyForm Noncommercial License
+1.0.0 (see LICENSE). The model weights are licensed under MODEL_LICENSE.md (non-commercial). Commercial use of the
+code, of the weights, or of anything derived from them requires the prior written agreement of Factory Group.
+For a commercial licence, contact Factory Group: Andrija Petrović, andrija.petrovic@factoryww.com.
+
 This repository is built on tiny-voca by Muhammed Nazeem (https://github.com/n4ze3m/tiny-voca), Apache License 2.0.
 The package under src/tiny_voca started from that code and has been changed: eight languages, a voice table shared
 across languages, voice cloning from a speaker embedding, word-chunk streaming, forced alignment for the new languages,
 a finer vocoder envelope and statistic-matching training losses. See README.md for the list of changes.
+The parts that come from tiny-voca remain available under the Apache License 2.0 (LICENSE-tiny-voca); the changes and
+all new code are licensed under the PolyForm Noncommercial License 1.0.0.
